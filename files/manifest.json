@@ -1,0 +1,27 @@
+{
+ "restorer": {
+  "file": "restorer.btf",
+  "sha256": "6c64c8f3dc515daec395584d19b399d8e67fa1a089fc31b759c1d5a5f22e9584",
+  "bytes": 28672,
+  "version": "v0.9.15"
+ },
+ "calfix": {
+  "file": "calfix.btf",
+  "sha256": "53a6568ae8723ac962ead81337a8913347beb34cbdfca028d3bb1fc313ad27f2",
+  "bytes": 31744,
+  "version": "calfix (donor: the image's calibration)"
+ },
+ "stock": {
+  "file": "stock.btf",
+  "sha256": "9bcabd016357cfee19f436b4e40dc424e241e4e8e34e684d8dbcb13a8e8c3e01",
+  "bytes": 676428,
+  "version": "Radtel RT-950 Pro ICON V0.30"
+ },
+ "spi": {
+  "file": "spi.bin.gz",
+  "sha256": "766b216f10210a379c3b01db234a3dad0f4c40c3cc2f4e65492ea756a19c328b",
+  "bytes": 4194304,
+  "packed": 1295201,
+  "version": "black, factory (Oct 11, 2026)"
+ }
+}
