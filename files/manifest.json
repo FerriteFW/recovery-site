@@ -1,9 +1,9 @@
 {
  "restorer": {
   "file": "restorer.btf",
-  "sha256": "6c64c8f3dc515daec395584d19b399d8e67fa1a089fc31b759c1d5a5f22e9584",
-  "bytes": 28672,
-  "version": "v0.9.15"
+  "sha256": "0540c7de1b48a910ac4d265c3a2298b2add846d38e972fd26114463f9bf4e904",
+  "bytes": 32768,
+  "version": "main, Dec 16, 2026"
  },
  "calfix": {
   "file": "calfix.btf",
